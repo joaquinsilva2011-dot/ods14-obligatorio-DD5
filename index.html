@@ -1,1 +1,155 @@
-<h1>holamundo</h1>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="logo">
+            ODS 14<br> OCÉANOS
+        </div>
+
+        <button class="menu-btn">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#hero">Situación actual</a></li>
+                <li><a href="#galeria">Objetivo</a></li>
+                <li><a href="#Noticias">Novedades</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+        <section id="hero">
+            <div>
+                <H1>El océano no pierde <span class="h1-color">color</span> Está perdiendo vida.</H1>
+                <p>Los arrecifes de coral cumplen un rol esencial en los océanos y hoy enfrentan amenazas causadas por
+                    el cambio climático y la contaminación. El ODS 14 busca conservar los ecosistemas marinos y promover
+                    un futuro más sostenible para la vida submarina.</p>
+            </div>
+        </section>
+        <div id="formulario">
+            <h2>Nos ponemos en contacto</h2>
+            <p>Registrate y nuestro equipo de conservación te enviará reportes y alertas de blanqueamiento.</p>
+
+            <form action="#" method="POST">
+                <input type="email" placeholder="Tu correo electrónico" required>
+
+                <select required>
+                    <option value="" disabled selected>Seleccioná tu perfil</option>
+                    <option value="voluntario">Quiero ser voluntario</option>
+                    <option value="cientifico">Soy científico / Investigador</option>
+                    <option value="ONG">Represento a una ONG / Institución</option>
+                    <option value="otro">Consulta general</option>
+                </select>
+
+                <button type="submit">Sumarme al registro</button>
+            </form>
+        </div>
+
+        <section id="galeria">
+
+            <div class="galeria-item img-pura">
+                <img src="img/Contaminacion.jpg" alt="Contaminacion">
+            </div>
+
+            <div class="galeria-item img-pura">
+                <img src="img/Botella.jpg" alt="Contaminacion plastica">
+            </div>
+
+            <div class="galeria-item tarjeta-btn">
+                <div class="contenido-tarjeta">
+                    <h2>El 88% de la superficie oceánica ya está contaminada.</h2>
+                    <a href="https://theoceancleanup.com/plastic-tracker/" target="_blank" class="btn-enlace">Ver mapa</a>
+                </div>
+            </div>
+
+            <div class="galeria-item tarjeta-texto">
+                <div class="contenido-tarjeta">
+                    <h2>El objetivo para 2030</h2>
+                    <p>La meta global para regular la pesca sostenible y restaurar los hábitats marinos antes de que sea tarde.</p>
+                </div>
+            </div>
+
+            <div class="galeria-item img-pura">
+                <img src="img/pECES2.jpg" alt="Muestra de tejido coralino">
+            </div>
+
+            <div class="galeria-item img-pura">
+                <img src="img/Peces1.jpg" alt="Blanqueamiento severo">
+            </div>
+
+        </section>
+
+        <section id="Noticias">
+            <h2>Novedades recientes</h2>
+            <div class="grilla-noticias">
+                <article>
+                    <span class="banderin">Alerta</span>
+                    <img src="img/Tapaboca-en-mar.jpg" alt="Barbijo descartado en la playa">
+                    <h2>Residuos invisibles: El impacto de la pandemia cuatro años después</h2>
+                    <p>El fin de la crisis sanitaria dejó una huella de microplásticos y barbijos que hoy altera los
+                        ecosistemas costeros del Atlántico Sur.</p>
+                    <button>Leer mas</button>
+                </article>
+                <article>
+                    <span class="banderin">Actualidad</span>
+                    <img src="img/Sismica.jpg" alt="Prospección sísmica">
+                    <h2>Prospección sísmica en Uruguay: Ciencia alerta por impacto sonoro</h2>
+                    <p>Los estudios de suelo marítimo en la plataforma uruguaya encienden las alarmas por su impacto en
+                        la
+                        fauna marina local.</p>
+                    <button>Leer mas</button>
+                </article>
+                <article>
+                    <span class="banderin">Destacado</span>
+                    <img src="img/Coral2.jpg" alt="Coral blanqueado">
+                    <h2>Nuevos santuarios marinos: Un refugio para la biodiversidad</h2>
+                    <p>Avanzan los proyectos para declarar zonas de exclusión pesquera en áreas clave donde los corales
+                        luchan por recuperarse.</p>
+                    <button>Leer mas</button>
+                </article>
+                <article>
+                    <img src="img/Pescadores2.jpg" alt="Peces atrapados en red de pesca">
+                    <h2>Pesca ilegal en la milla 200: El gran desafío del Atlántico</h2>
+                    <p>El monitoreo satelital revela la intensa actividad nocturna de flotas extranjeras en el límite de
+                        nuestras aguas soberanas.</p>
+                    <button>Leer mas</button>
+                </article>
+                <article>
+                    <img src="img/Tortugas.jpg" alt="Surfistas rescatando tortuga marina">
+                    <h2>Guardianes de la costa: El rescate civil que salva vidas en la arena</h2>
+                    <p>Vecinos y surfistas se organizan en las playas locales para asistir a la fauna marina afectada
+                        por
+                        las redes y el plástico.</p>
+                    <button>Leer mas</button>
+                </article>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <H3>Redes Sociales</H3>
+        <div class="redes-sociales">
+            <a href="#"><img src="img/LinkedIn_icon.svg.png" alt="LinkedIn_icon"></a>
+            <a href="#"><img src="img/X-icon.jpg.avif" alt="X-icon"></a>
+            <a href="#"><img src="img/Instagram_icon.png" alt="Instagram"></a>
+            <a href="#"><img src="img/WhatsApp.svg.png" alt="Whatsapp-Icon"></a>
+        </div>
+
+    </footer>
+</body>
+
+</html>
